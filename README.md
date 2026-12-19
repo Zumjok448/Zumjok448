@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hello there, I'm Zumjok448 🧩
 
-<!--
-**Zumjok448/Zumjok448** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer engineering student who enjoys thrifting
 
-Here are some ideas to get you started:
+> Hi everyone, I'm a build engineer. Fixing bugs and making coffee. Mostly HTML & CSS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Big on coffee. Trying to keep the plants alive.
+
+**Which languages do you speak?**
+Speaks Bulgarian.
+
+_Always happy to talk shop._
